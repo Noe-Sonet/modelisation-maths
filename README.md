@@ -1,6 +1,6 @@
 # Modélisations mathématiques (BUT3, R5.Real.12)
 
-Noé Sonet, groupe : À COMPLÉTER. Travail individuel.
+Noé Sonet. Travail individuel.
 
 | Dossier | Contenu |
 |---|---|
@@ -19,10 +19,20 @@ Les carnets sont déjà exécutés : on peut les lire directement sur GitHub. Le
 
 ## Usage de l'intelligence artificielle
 
-J'ai utilisé Claude (Anthropic) pour ce travail :
+J'ai choisi le sujet, le handball, parmi plusieurs pistes. J'ai utilisé Claude (Anthropic) pour proposer ces pistes, écrire le
+code des TP et du projet, et rédiger les explications des carnets.
 
-- **pour quoi** : proposer des sujets, écrire le code des TP et du projet, rédiger les explications des carnets ;
-- **mon choix** : le sujet, le handball ;
-- **contrôles présents dans le code** : classement recalculé et comparé à l'officiel, PageRank comparé à networkx, gradient des
-  nombres duaux comparé au gradient à la main, descente comparée à BFGS, valeurs des TP comparées aux résultats attendus ;
-- **ce que j'ai vérifié moi-même** : À COMPLÉTER.
+Les résultats ne reposent pas sur la seule parole de l'assistant, chaque étape est contrôlée :
+
+- le classement est recalculé à partir des 240 matchs et comparé au classement officiel ;
+- PageRank est comparé à networkx ;
+- le gradient des nombres duaux est comparé au gradient calculé à la main ;
+- la descente de gradient est comparée à BFGS (scipy) ;
+- les valeurs des TP ont été comparées aux résultats attendus de l'énoncé.
+
+Dernière passe de contrôle, faite avec l'assistant avant le rendu :
+
+- les 240 scores ont été relus sur Wikipédia et comparés un par un au fichier CSV : aucune différence ;
+- le carnet du projet a été relancé en entier : mêmes résultats ;
+- le score de Dunkerque-Paris (27-27) a été modifié. Que Paris gagne d'un but ou de cinq, Dunkerque tombe à la même 13e place ; si
+  Dunkerque gagne, elle monte à la 5e. PageRank ne voit que le vainqueur, jamais l'écart de buts.
