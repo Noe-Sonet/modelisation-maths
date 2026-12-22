@@ -21,6 +21,7 @@ Les carnets sont déjà exécutés : on peut les lire directement sur GitHub. Le
 
 J'ai choisi le sujet, le handball, parmi plusieurs pistes. J'ai utilisé Claude (Anthropic) pour proposer ces pistes, écrire le
 code des TP et du projet, et rédiger les explications des carnets.
+Les avis de la partie « Mon avis de joueur » du projet sont les miens.
 
 Les résultats ne reposent pas sur la seule parole de l'assistant, chaque étape est contrôlée :
 

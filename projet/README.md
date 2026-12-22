@@ -44,6 +44,14 @@ celles du hasard.
 **6. Le milieu du tableau tient en partie au hasard.** En rejouant 10 000 saisons, Paris est champion dans 62 % des cas, et Aix finit
 n'importe où entre la 5e et la 12e place.
 
+## Mon avis de joueur
+
+Je joue au handball depuis six ans, d'où ce sujet.
+
+- **Dunkerque 9e avec PageRank** : la place me paraît crédible, mais pas la méthode, car presque la moitié du score vient d'un seul match nul.
+- **Les bêtes noires** : je n'y crois pas trop, et les données vont dans ce sens, même si une saison ne suffit pas à trancher.
+- **L'écart de buts** : pour moi il montre vraiment le niveau. Chez les pros on ne se relâche pas, car le goal-average est important.
+
 ## Fichiers
 
 | Fichier | Rôle |
