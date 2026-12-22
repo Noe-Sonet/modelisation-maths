@@ -52,8 +52,6 @@ Je joue au handball depuis six ans, d'où ce sujet.
 - **Les bêtes noires** : je n'y crois pas trop, et les données vont dans ce sens, même si une saison ne suffit pas à trancher.
 - **L'écart de buts** : pour moi il montre vraiment le niveau. Chez les pros on ne se relâche pas, car le goal-average est important.
 - **L'avantage du terrain** : je le ressens quand je joue à domicile. Les supporters aident, même si ça ne fait pas tout (58 % à forces égales).
-- **Mes deux surprises** : Paris n'est champion que dans 62 % des saisons rejouées, et une descente avec un pas trop grand donne des
-  résultats faux sans aucun message d'erreur.
 - **Ce qui m'a le plus surpris** : le PSG n'est champion que dans 62 % des saisons rejouées, et une descente au pas trop grand donne des
   forces fausses sans aucun message d'erreur.
 
